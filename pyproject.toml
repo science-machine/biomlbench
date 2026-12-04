@@ -7,7 +7,7 @@ name = "bioml-bench"
 version = "0.1.0"
 description = "A benchmark suite for evaluating machine learning agents on biomedical tasks"
 readme = "README.md"
-requires-python = ">=3.11"
+requires-python = ">=3.11,<3.13"
 license = {text = "MIT"}
 authors = [
     {name = "BioML-bench Team"}
